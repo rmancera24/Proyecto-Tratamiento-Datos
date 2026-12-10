@@ -167,12 +167,11 @@ Ambas implementaciones confirman la misma conclusión: **prácticamente toda la 
 
 ## 6. Reparto de tareas y contribuciones del equipo
 
-El desarrollo del proyecto se ha dividido entre los tres integrantes del equipo combinando trabajo colaborativo en el cuaderno inicial y especialización técnica para la fase de mayor carga computacional:
+El trabajo se ha distribuido entre los tres integrantes del equipo asignando los bloques del proyecto de la siguiente forma:
 
-- **Roberto:** Responsable de las tareas con mayor demanda computacional y de infraestructura en GPU. Diseñó e implementó la arquitectura modular en Python local (`02_Local_python/`) aprovechando su GPU dedicada para acelerar el cálculo de embeddings (`MiniLM`), el entrenamiento de las redes neuronales en PyTorch y el *fine-tuning* completo de `DistilBERT`, así como la comparativa sistemática entre ambas implementaciones y la gestión del repositorio en GitHub.
-- **Aitor:** Responsable del análisis exploratorio de datos (EDA), limpieza y filtrado del conjunto de datos CORDIS, mapeo jerárquico de la taxonomía EuroSciVoc (Nivel 1 y Nivel 2) y desarrollo del preprocesamiento lingüístico con SpaCy y las representaciones base (`TF-IDF` y `Word2Vec`) en el cuaderno de Google Colab (`01_Collab_Notebook/`).
-- **Alejandro:** Responsable del protocolo de evaluación estadística (intervalos de confianza *bootstrap*, pruebas de significancia y matrices de confusión), del análisis cualitativo de errores (evaluación sobre etiquetas descartadas y confusiones entre subáreas hermanas), del diseño de la extensión de metadatos frente a texto (Apartado 5) y de la redacción del informe final y las diapositivas de presentación.
-
+- **Aitor:** **Apartado 4.1 (Análisis exploratorio)** y **Apartado 4.2 (Representación vectorial)** — limpieza de datos, distribución de clases, visualizaciones EDA, preprocesamiento de texto, TF-IDF y Word2Vec.
+- **Roberto:** **Apartado 4.2 (Embeddings contextuales)** y **Apartado 4.3 (Modelado)** — entrenamiento y ajuste de modelos clásicos, red neuronal en PyTorch y *fine-tuning* de Transformers con Hugging Face, además de la implementación modular en local para aprovechar la GPU en las tareas de mayor carga computacional.
+- **Alejandro:** **Apartado 4.4 (Evaluación comparativa)** y **Apartado 5 (Extensión)** — métricas en Nivel 1 y Nivel 2, intervalos de significancia, análisis de errores y estudio comparativo entre texto y metadatos administrativos.
 ---
 
 ## 7. Reproducibilidad y guía de ejecución
