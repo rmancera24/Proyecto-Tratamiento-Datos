@@ -68,4 +68,35 @@ El desarrollo comenzó en **Google Colab** para prototipar rápido y validar tod
 3. **Naturaleza multietiqueta del problema:** Como demuestra el análisis de errores de `version_colab/`, más de la mitad de los errores estrictos (**53,63 %**) corresponden en realidad a etiquetas secundarias válidas del proyecto que fueron descartadas al simplificar el problema a clasificación multiclase, elevando la Accuracy relajada al **77,34 %**.
 ```[cite: 58, 59, 64, 71]
 
-Si quieres, también puedo prepararte un pequeño `README.md` específico para meter dentro de `version_colab/` o `version_local/` con los comandos exactos de ejecución de cada carpeta.
+ Cómo ejecutar el proyecto
+
+> **Nota sobre los datos:** Por tamaño y buenas prácticas, los archivos originales de CORDIS (`projects.xlsx` y `SciVocCodes.xlsx`) no están subidos al repositorio. Antes de ejecutar cualquiera de las dos versiones, debes descargar ambos archivos y colocarlos en la ruta indicada abajo.
+
+---
+
+### Opción A: Ejecutar `version_colab/` (Google Colab)
+
+1. **Preparar Google Drive:**
+   * Crea una carpeta llamada `Proyecto_H2020` en la raíz de tu Google Drive (`/MyDrive/Proyecto_H2020`).
+   * Sube dentro de esa carpeta los dos archivos originales: `projects.xlsx` y `SciVocCodes.xlsx`.
+2. **Abrir el cuaderno en Colab:**
+   * Sube o abre `version_colab/ProyectoDatos.ipynb` en [Google Colab](https://colab.research.google.com/).
+3. **Activar la GPU:**
+   * En el menú superior ve a **Entorno de ejecución → Cambiar tipo de entorno de ejecución** y selecciona **GPU T4** (acelerador de hardware).
+4. **Ejecutar el pipeline:**
+   * Ejecuta las celdas secuencialmente (**Entorno de ejecución → Ejecutar todas**).
+   * La primera celda instalará automáticamente las dependencias (`gensim`, `wordcloud`, `transformers`, `datasets`, `accelerate`, `spacy`, `en_core_web_sm`, `openpyxl`, etc.) y montará tu Google Drive.
+   * El cuaderno guarda automáticamente los resultados intermedios en `Proyecto_H2020/cache/` (para no repetir cálculos si se reinicia la sesión) y las gráficas finales en `Proyecto_H2020/figures/`.
+
+---
+
+Opción B: Ejecutar `version_local/` (Windows 11 · PowerShell · Python 3.11)
+
+> **Entorno de referencia:** Probado en Windows 11 con Python 3.11 y una GPU **NVIDIA GeForce RTX 5070 Ti** (`torch==2.9.1+cu128` para PyTorch/DistilBERT y DirectML para MiniLM). También es totalmente ejecutable **sin GPU (solo CPU)**.
+
+#### 1. Clonar el repositorio y comprobar los archivos
+Abre la terminal de PowerShell en la carpeta del proyecto (`version_local/`):
+
+```powershell
+git clone [https://github.com/rmancera24/Proyecto-Tratamiento-Datos.git](https://github.com/rmancera24/Proyecto-Tratamiento-Datos.git)
+cd Proyecto-Tratamiento-Datos\version_local
