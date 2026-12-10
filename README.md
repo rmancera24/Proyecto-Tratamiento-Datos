@@ -1,4 +1,3 @@
-# Proyecto-Tratamiento-Datos
 # Clasificación Científica de Proyectos Europeos (CORDIS)
 
 Este repositorio contiene el desarrollo completo del proyecto de clasificación de textos científicos sobre la base de datos europea **CORDIS** (35.378 proyectos originales; **31.982 proyectos válidos** tras el filtrado a Nivel 2, correspondientes al 90,40 % del conjunto inicial, distribuidos en **6 áreas de Nivel 1** y **39 subáreas de Nivel 2**).
@@ -66,9 +65,10 @@ El desarrollo comenzó en **Google Colab** para prototipar rápido y validar tod
 1. **Impacto del balanceo de clases:** En `version_colab/`, el uso de `class_weight="balanced"` en `TF-IDF + LogReg` impulsa el Macro-F1 hasta **0,3824** a costa de perder algo de Accuracy, mientras que `BERT Fine-Tuned` (sin pesos de clase y con `lr=2e-5`) logra la mayor Accuracy global (**0,5717**) pero penaliza las clases muy minoritarias. En `version_local/`, `DistilBERT` con `lr=5e-5` consigue el mejor equilibrio global (**0,3918 de Macro-F1** y **0,5522 de Accuracy**).
 2. **Representaciones congeladas:** Los embeddings congelados de `MiniLM` (entrenado para similitud semántica) superan al *mean pooling* de `bert-base-uncased` congelado, aunque en ambos casos el texto disperso (**TF-IDF**) sigue siendo extremadamente competitivo por la alta especificidad del vocabulario científico.
 3. **Naturaleza multietiqueta del problema:** Como demuestra el análisis de errores de `version_colab/`, más de la mitad de los errores estrictos (**53,63 %**) corresponden en realidad a etiquetas secundarias válidas del proyecto que fueron descartadas al simplificar el problema a clasificación multiclase, elevando la Accuracy relajada al **77,34 %**.
-```[cite: 58, 59, 64, 71]
 
- Cómo ejecutar el proyecto
+---
+
+## Cómo ejecutar el proyecto
 
 > **Nota sobre los datos:** Por tamaño y buenas prácticas, los archivos originales de CORDIS (`projects.xlsx` y `SciVocCodes.xlsx`) no están subidos al repositorio. Antes de ejecutar cualquiera de las dos versiones, debes descargar ambos archivos y colocarlos en la ruta indicada abajo.
 
@@ -90,7 +90,7 @@ El desarrollo comenzó en **Google Colab** para prototipar rápido y validar tod
 
 ---
 
-Opción B: Ejecutar `version_local/` (Windows 11 · PowerShell · Python 3.11)
+### Opción B: Ejecutar `version_local/` (Windows 11 · PowerShell · Python 3.11)
 
 > **Entorno de referencia:** Probado en Windows 11 con Python 3.11 y una GPU **NVIDIA GeForce RTX 5070 Ti** (`torch==2.9.1+cu128` para PyTorch/DistilBERT y DirectML para MiniLM). También es totalmente ejecutable **sin GPU (solo CPU)**.
 
@@ -100,3 +100,96 @@ Abre la terminal de PowerShell en la carpeta del proyecto (`version_local/`):
 ```powershell
 git clone [https://github.com/rmancera24/Proyecto-Tratamiento-Datos.git](https://github.com/rmancera24/Proyecto-Tratamiento-Datos.git)
 cd Proyecto-Tratamiento-Datos\version_local
+```
+
+Coloca los archivos originales (`projects.xlsx` y `SciVocCodes.xlsx`) dentro de una subcarpeta `datos/` y comprueba que todo está en su sitio (las tres líneas deben devolver `True`):
+
+```powershell
+Test-Path .\main.py
+Test-Path .\datos\projects.xlsx
+Test-Path .\datos\SciVocCodes.xlsx
+```
+
+#### 2. Crear el entorno virtual e instalar dependencias
+Define la ruta al Python del entorno (ejecuta esta línea cada vez que abras una terminal nueva):
+
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+```
+
+Crea el entorno virtual con Python 3.11 e instala las dependencias según tu hardware:
+
+* **Si tienes GPU NVIDIA (CUDA 12.8):**
+  ```powershell
+  py -3.11 -m venv .venv
+  & $py -m pip install --upgrade pip
+  & $py -m pip install torch==2.9.1 --index-url [https://download.pytorch.org/whl/cu128](https://download.pytorch.org/whl/cu128)
+  & $py -m pip install -r .\requirements.txt
+  & $py -m pip check
+  ```
+
+* **Si NO tienes GPU (instalación solo CPU):**
+  ```powershell
+  py -3.11 -m venv .venv
+  & $py -m pip install --upgrade pip
+  & $py -m pip install -r .\requirements.txt
+  & $py -m pip check
+  ```
+
+*(Nota: los comandos con `& $py` usan directamente el Python de `.venv`, por lo que funcionan tanto si el entorno está activado como si no.)*
+
+#### 3. Comprobar la GPU *(opcional; saltar si ejecutas solo en CPU)*
+Verifica que PyTorch detecta CUDA (para la red neuronal y DistilBERT):
+
+```powershell
+& $py -c "import torch; print(torch.__version__); print(torch.cuda.get_device_name(0)); print(torch.ones(1, device='cuda'))"
+```
+
+Verifica MiniLM con DirectML (la primera ejecución requiere conexión a internet para descargar los modelos):
+
+```powershell
+& $py .\apartado_4_2.py transformer --dispositivo gpu --prueba
+```
+Debe aparecer: `Prueba correcta: GPU | Dimensión: 384`.
+
+#### 4. Ejecutar TODO el proyecto
+El script `main.py` lanza todas las etapas en orden: **4.1** (análisis y etiquetas) → **4.2** (TF-IDF, Word2Vec, MiniLM) → **4.3** (entrenamiento y test en 39 clases) → **4.4** (6 clases y evaluación comparativa) → **5** (texto y metadatos).
+
+* **Ejecución con GPU (recomendado si dispones de GPU):**
+  ```powershell
+  & $py .\main.py todo --dispositivo gpu
+  ```
+  *(TF-IDF, Word2Vec y la Regresión Logística se ejecutan en CPU; las redes neuronales, MiniLM y el fine-tuning de DistilBERT usan la GPU).*
+
+* **Ejecución con detección automática (usa GPU si está disponible y, si no, CPU):**
+  ```powershell
+  & $py .\main.py todo --dispositivo auto
+  ```
+
+* **Ejecución íntegra en CPU (sin usar GPU):**
+  ```powershell
+  & $py .\main.py todo --dispositivo cpu
+  ```
+
+> **Uso de varios hilos en CPU:** Al ejecutar en CPU, PyTorch, NumPy, ONNX Runtime y Scikit-learn aprovechan automáticamente múltiples hilos del procesador (salvo Word2Vec, que fija `workers=1` de forma intencionada para garantizar reproducibilidad exacta con la semilla). Si quieres limitar o fijar explícitamente el número de hilos de CPU en PowerShell (por ejemplo, a 8 hilos) para no saturar el equipo, define estas variables justo antes de ejecutar `main.py`:
+> ```powershell
+> $env:OMP_NUM_THREADS = "8"
+> $env:MKL_NUM_THREADS = "8"
+> & $py .\main.py todo --dispositivo cpu
+> ```
+
+#### 5. Comprobar el final y consultar los resultados
+Al terminar, comprueba que el código de salida es `0` (sin errores):
+
+```powershell
+$LASTEXITCODE
+```
+
+Para inspeccionar las tablas finales en la terminal y abrir el informe PDF de la extensión:
+
+```powershell
+Import-Csv .\resultados_4_3\comparacion_test.csv | Format-Table -AutoSize
+Import-Csv .\resultados_4_4\comparacion_niveles.csv | Format-Table -AutoSize
+Import-Csv .\resultados_5\test.csv | Format-Table -AutoSize
+Invoke-Item .\resultados_5\Informe_CORDIS_5.pdf
+```
