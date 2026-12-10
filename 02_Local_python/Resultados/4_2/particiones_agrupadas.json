@@ -1,0 +1,18 @@
+{
+  "metodo": "StratifiedGroupKFold",
+  "semilla": 42,
+  "bloques": 7,
+  "proyectos": {
+    "train": 22844,
+    "val": 4569,
+    "test": 4569
+  },
+  "grupos_repetidos": 22,
+  "resumenes_compartidos": 0,
+  "firma_textos": "31e92f2e2e5b7f17ea2ad2867f5223985d173f3dc657e853f1d219775c8f8db5",
+  "sha256_csv": {
+    "train": "a3f64c65b99fb353946922baaf371484419c0ff28f5cf98f7e4a60491323a17a",
+    "val": "b40bb3180f425822411e449847de1fee3f81e7feaf240566bb61bd5fa4df7bf6",
+    "test": "96be960c2fd3fdf2c931f8585ef70017111087d1dbc26ac5267a1482aaefd087"
+  }
+}

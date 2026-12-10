@@ -1,0 +1,205 @@
+modelo,real,predicha,tipo,casos,fraccion_de_clase_real
+baseline,engineering and technology,natural sciences,entre áreas,945,1.0
+baseline,social sciences,natural sciences,entre áreas,843,1.0
+baseline,medical and health sciences,natural sciences,entre áreas,734,1.0
+finetuning_texto,engineering and technology,natural sciences,entre áreas,243,0.2571428571428571
+clasico_word2vec,engineering and technology,natural sciences,entre áreas,237,0.2507936507936508
+clasico_transformer,engineering and technology,natural sciences,entre áreas,236,0.24973544973544973
+finetuning_texto,medical and health sciences,natural sciences,entre áreas,231,0.31471389645776565
+red_word2vec,engineering and technology,natural sciences,entre áreas,229,0.24232804232804234
+red_tfidf,engineering and technology,natural sciences,entre áreas,227,0.2402116402116402
+red_transformer,natural sciences,engineering and technology,entre áreas,227,0.12688652878703185
+clasico_word2vec,natural sciences,engineering and technology,entre áreas,215,0.12017887087758525
+clasico_tfidf,engineering and technology,natural sciences,entre áreas,213,0.2253968253968254
+red_transformer,engineering and technology,natural sciences,entre áreas,210,0.2222222222222222
+red_tfidf,natural sciences,engineering and technology,entre áreas,208,0.11626607043040806
+clasico_transformer,natural sciences,engineering and technology,entre áreas,204,0.11403018446059252
+red_word2vec,natural sciences,engineering and technology,entre áreas,191,0.106763555058692
+clasico_transformer,social sciences,natural sciences,entre áreas,189,0.22419928825622776
+clasico_tfidf,natural sciences,engineering and technology,entre áreas,185,0.1034097261039687
+clasico_word2vec,medical and health sciences,natural sciences,entre áreas,179,0.2438692098092643
+clasico_word2vec,social sciences,natural sciences,entre áreas,176,0.20877817319098457
+red_tfidf,medical and health sciences,natural sciences,entre áreas,172,0.23433242506811988
+red_word2vec,natural sciences,medical and health sciences,entre áreas,170,0.09502515371716043
+red_transformer,social sciences,natural sciences,entre áreas,169,0.20047449584816132
+finetuning_texto,social sciences,natural sciences,entre áreas,169,0.20047449584816132
+clasico_tfidf,medical and health sciences,natural sciences,entre áreas,167,0.22752043596730245
+baseline,humanities,natural sciences,entre áreas,165,1.0
+clasico_transformer,medical and health sciences,natural sciences,entre áreas,160,0.21798365122615804
+finetuning_texto,natural sciences,engineering and technology,entre áreas,158,0.08831749580771381
+red_transformer,natural sciences,medical and health sciences,entre áreas,155,0.08664058133035216
+red_word2vec,social sciences,natural sciences,entre áreas,150,0.17793594306049823
+red_transformer,medical and health sciences,natural sciences,entre áreas,150,0.20435967302452315
+clasico_transformer,natural sciences,medical and health sciences,entre áreas,146,0.08160983789826719
+clasico_tfidf,social sciences,natural sciences,entre áreas,144,0.1708185053380783
+red_tfidf,social sciences,natural sciences,entre áreas,142,0.16844602609727166
+red_word2vec,medical and health sciences,natural sciences,entre áreas,136,0.18528610354223432
+clasico_word2vec,natural sciences,medical and health sciences,entre áreas,135,0.07546115148127445
+red_tfidf,natural sciences,medical and health sciences,entre áreas,127,0.07098937954164337
+clasico_transformer,natural sciences,social sciences,entre áreas,121,0.06763555058692007
+red_transformer,social sciences,engineering and technology,entre áreas,121,0.1435349940688019
+red_tfidf,natural sciences,social sciences,entre áreas,120,0.06707657909446618
+clasico_transformer,social sciences,engineering and technology,entre áreas,119,0.14116251482799524
+clasico_word2vec,social sciences,engineering and technology,entre áreas,115,0.13641755634638197
+clasico_word2vec,natural sciences,social sciences,entre áreas,113,0.06316377864728899
+red_word2vec,social sciences,engineering and technology,entre áreas,112,0.132858837485172
+clasico_tfidf,natural sciences,medical and health sciences,entre áreas,111,0.06204583566238122
+red_transformer,natural sciences,social sciences,entre áreas,108,0.06036892118501956
+red_word2vec,natural sciences,social sciences,entre áreas,106,0.05925097820011179
+clasico_tfidf,natural sciences,social sciences,entre áreas,104,0.05813303521520403
+baseline,agricultural sciences,natural sciences,entre áreas,93,1.0
+red_tfidf,social sciences,engineering and technology,entre áreas,88,0.10438908659549229
+clasico_word2vec,engineering and technology,social sciences,entre áreas,87,0.09206349206349207
+red_tfidf,engineering and technology,social sciences,entre áreas,84,0.08888888888888889
+clasico_tfidf,social sciences,engineering and technology,entre áreas,80,0.09489916963226572
+clasico_transformer,engineering and technology,social sciences,entre áreas,79,0.0835978835978836
+finetuning_texto,natural sciences,social sciences,entre áreas,76,0.042481833426495245
+clasico_tfidf,engineering and technology,social sciences,entre áreas,73,0.07724867724867725
+finetuning_texto,social sciences,engineering and technology,entre áreas,71,0.08422301304863583
+red_transformer,engineering and technology,social sciences,entre áreas,65,0.06878306878306878
+red_word2vec,engineering and technology,social sciences,entre áreas,62,0.0656084656084656
+finetuning_texto,natural sciences,medical and health sciences,entre áreas,56,0.03130240357741755
+finetuning_texto,engineering and technology,social sciences,entre áreas,53,0.056084656084656084
+red_word2vec,social sciences,humanities,entre áreas,49,0.05812574139976275
+red_word2vec,engineering and technology,medical and health sciences,entre áreas,47,0.04973544973544974
+red_transformer,engineering and technology,medical and health sciences,entre áreas,43,0.0455026455026455
+clasico_transformer,engineering and technology,medical and health sciences,entre áreas,40,0.042328042328042326
+clasico_transformer,humanities,social sciences,entre áreas,39,0.23636363636363636
+finetuning_texto,social sciences,medical and health sciences,entre áreas,38,0.045077105575326216
+clasico_tfidf,engineering and technology,medical and health sciences,entre áreas,37,0.039153439153439155
+clasico_word2vec,engineering and technology,medical and health sciences,entre áreas,37,0.039153439153439155
+red_transformer,social sciences,humanities,entre áreas,37,0.04389086595492289
+red_transformer,social sciences,medical and health sciences,entre áreas,37,0.04389086595492289
+clasico_word2vec,agricultural sciences,natural sciences,entre áreas,36,0.3870967741935484
+clasico_word2vec,humanities,social sciences,entre áreas,36,0.21818181818181817
+finetuning_texto,agricultural sciences,natural sciences,entre áreas,36,0.3870967741935484
+red_tfidf,social sciences,humanities,entre áreas,34,0.04033214709371293
+red_transformer,humanities,social sciences,entre áreas,34,0.20606060606060606
+finetuning_texto,social sciences,humanities,entre áreas,34,0.04033214709371293
+clasico_tfidf,humanities,social sciences,entre áreas,33,0.2
+clasico_word2vec,humanities,natural sciences,entre áreas,33,0.2
+clasico_word2vec,medical and health sciences,social sciences,entre áreas,33,0.04495912806539509
+clasico_transformer,social sciences,humanities,entre áreas,33,0.03914590747330961
+clasico_transformer,social sciences,medical and health sciences,entre áreas,33,0.03914590747330961
+red_word2vec,social sciences,medical and health sciences,entre áreas,33,0.03914590747330961
+clasico_tfidf,agricultural sciences,natural sciences,entre áreas,32,0.34408602150537637
+red_tfidf,social sciences,medical and health sciences,entre áreas,32,0.03795966785290629
+red_transformer,agricultural sciences,natural sciences,entre áreas,31,0.3333333333333333
+finetuning_texto,humanities,social sciences,entre áreas,31,0.18787878787878787
+finetuning_texto,medical and health sciences,engineering and technology,entre áreas,31,0.04223433242506812
+clasico_word2vec,social sciences,humanities,entre áreas,30,0.03558718861209965
+clasico_transformer,agricultural sciences,natural sciences,entre áreas,30,0.3225806451612903
+red_tfidf,engineering and technology,medical and health sciences,entre áreas,30,0.031746031746031744
+red_tfidf,humanities,social sciences,entre áreas,30,0.18181818181818182
+red_word2vec,humanities,social sciences,entre áreas,30,0.18181818181818182
+red_transformer,medical and health sciences,engineering and technology,entre áreas,30,0.04087193460490463
+clasico_tfidf,humanities,natural sciences,entre áreas,29,0.17575757575757575
+red_word2vec,agricultural sciences,natural sciences,entre áreas,29,0.3118279569892473
+red_word2vec,humanities,natural sciences,entre áreas,29,0.17575757575757575
+red_transformer,agricultural sciences,engineering and technology,entre áreas,29,0.3118279569892473
+finetuning_texto,humanities,natural sciences,entre áreas,29,0.17575757575757575
+clasico_tfidf,social sciences,humanities,entre áreas,28,0.033214709371293
+clasico_transformer,humanities,natural sciences,entre áreas,28,0.1696969696969697
+red_tfidf,medical and health sciences,engineering and technology,entre áreas,28,0.03814713896457766
+clasico_tfidf,social sciences,medical and health sciences,entre áreas,27,0.03202846975088968
+clasico_word2vec,agricultural sciences,engineering and technology,entre áreas,27,0.2903225806451613
+clasico_transformer,agricultural sciences,engineering and technology,entre áreas,27,0.2903225806451613
+clasico_transformer,medical and health sciences,engineering and technology,entre áreas,27,0.03678474114441417
+red_word2vec,agricultural sciences,engineering and technology,entre áreas,27,0.2903225806451613
+red_transformer,humanities,natural sciences,entre áreas,27,0.16363636363636364
+red_tfidf,agricultural sciences,natural sciences,entre áreas,26,0.27956989247311825
+red_word2vec,medical and health sciences,social sciences,entre áreas,26,0.035422343324250684
+red_tfidf,humanities,natural sciences,entre áreas,24,0.14545454545454545
+clasico_tfidf,medical and health sciences,engineering and technology,entre áreas,23,0.031335149863760216
+clasico_word2vec,social sciences,medical and health sciences,entre áreas,22,0.02609727164887307
+clasico_tfidf,medical and health sciences,social sciences,entre áreas,21,0.02861035422343324
+red_tfidf,agricultural sciences,engineering and technology,entre áreas,21,0.22580645161290322
+red_tfidf,medical and health sciences,social sciences,entre áreas,21,0.02861035422343324
+finetuning_texto,agricultural sciences,engineering and technology,entre áreas,21,0.22580645161290322
+finetuning_texto,engineering and technology,agricultural sciences,entre áreas,21,0.022222222222222223
+finetuning_texto,engineering and technology,medical and health sciences,entre áreas,20,0.021164021164021163
+clasico_tfidf,agricultural sciences,engineering and technology,entre áreas,19,0.20430107526881722
+clasico_transformer,medical and health sciences,social sciences,entre áreas,19,0.025885558583106268
+red_transformer,medical and health sciences,social sciences,entre áreas,17,0.02316076294277929
+clasico_word2vec,medical and health sciences,engineering and technology,entre áreas,16,0.021798365122615803
+red_tfidf,agricultural sciences,social sciences,entre áreas,16,0.17204301075268819
+red_tfidf,engineering and technology,agricultural sciences,entre áreas,16,0.016931216931216932
+finetuning_texto,social sciences,agricultural sciences,entre áreas,16,0.018979833926453145
+red_tfidf,natural sciences,humanities,entre áreas,15,0.008384572386808273
+red_transformer,natural sciences,agricultural sciences,entre áreas,15,0.008384572386808273
+clasico_tfidf,agricultural sciences,social sciences,entre áreas,14,0.15053763440860216
+red_word2vec,medical and health sciences,engineering and technology,entre áreas,14,0.01907356948228883
+red_word2vec,natural sciences,agricultural sciences,entre áreas,14,0.007825600894354388
+red_word2vec,natural sciences,humanities,entre áreas,14,0.007825600894354388
+red_word2vec,agricultural sciences,social sciences,entre áreas,13,0.13978494623655913
+finetuning_texto,medical and health sciences,social sciences,entre áreas,13,0.017711171662125342
+clasico_transformer,natural sciences,agricultural sciences,entre áreas,12,0.006707657909446618
+red_tfidf,natural sciences,agricultural sciences,entre áreas,12,0.006707657909446618
+finetuning_texto,natural sciences,agricultural sciences,entre áreas,12,0.006707657909446618
+clasico_tfidf,natural sciences,humanities,entre áreas,11,0.006148686416992733
+clasico_word2vec,agricultural sciences,social sciences,entre áreas,11,0.11827956989247312
+clasico_word2vec,natural sciences,agricultural sciences,entre áreas,11,0.006148686416992733
+red_transformer,engineering and technology,agricultural sciences,entre áreas,11,0.01164021164021164
+red_transformer,natural sciences,humanities,entre áreas,11,0.006148686416992733
+red_transformer,social sciences,agricultural sciences,entre áreas,11,0.013048635824436536
+clasico_tfidf,engineering and technology,agricultural sciences,entre áreas,10,0.010582010582010581
+clasico_word2vec,natural sciences,humanities,entre áreas,10,0.005589714924538848
+clasico_transformer,social sciences,agricultural sciences,entre áreas,10,0.011862396204033215
+finetuning_texto,natural sciences,humanities,entre áreas,10,0.005589714924538848
+clasico_tfidf,natural sciences,agricultural sciences,entre áreas,9,0.005030743432084964
+clasico_transformer,agricultural sciences,social sciences,entre áreas,9,0.0967741935483871
+red_word2vec,social sciences,agricultural sciences,entre áreas,9,0.010676156583629894
+clasico_transformer,engineering and technology,agricultural sciences,entre áreas,7,0.007407407407407408
+red_tfidf,agricultural sciences,medical and health sciences,entre áreas,7,0.07526881720430108
+red_tfidf,humanities,engineering and technology,entre áreas,7,0.04242424242424243
+red_tfidf,social sciences,agricultural sciences,entre áreas,7,0.00830367734282325
+clasico_tfidf,humanities,engineering and technology,entre áreas,6,0.03636363636363636
+clasico_tfidf,social sciences,agricultural sciences,entre áreas,6,0.0071174377224199285
+clasico_transformer,natural sciences,humanities,entre áreas,6,0.003353828954723309
+red_transformer,agricultural sciences,social sciences,entre áreas,6,0.06451612903225806
+finetuning_texto,humanities,engineering and technology,entre áreas,6,0.03636363636363636
+clasico_word2vec,agricultural sciences,medical and health sciences,entre áreas,5,0.053763440860215055
+clasico_word2vec,engineering and technology,agricultural sciences,entre áreas,5,0.005291005291005291
+clasico_word2vec,social sciences,agricultural sciences,entre áreas,5,0.005931198102016607
+clasico_transformer,humanities,engineering and technology,entre áreas,5,0.030303030303030304
+red_word2vec,agricultural sciences,medical and health sciences,entre áreas,5,0.053763440860215055
+red_word2vec,engineering and technology,agricultural sciences,entre áreas,5,0.005291005291005291
+clasico_tfidf,agricultural sciences,medical and health sciences,entre áreas,4,0.043010752688172046
+clasico_transformer,agricultural sciences,medical and health sciences,entre áreas,4,0.043010752688172046
+clasico_transformer,engineering and technology,humanities,entre áreas,4,0.004232804232804233
+red_tfidf,medical and health sciences,agricultural sciences,entre áreas,4,0.005449591280653951
+red_transformer,agricultural sciences,medical and health sciences,entre áreas,4,0.043010752688172046
+red_transformer,engineering and technology,humanities,entre áreas,4,0.004232804232804233
+red_transformer,humanities,engineering and technology,entre áreas,4,0.024242424242424242
+clasico_word2vec,medical and health sciences,agricultural sciences,entre áreas,3,0.004087193460490463
+red_tfidf,engineering and technology,humanities,entre áreas,3,0.0031746031746031746
+red_word2vec,engineering and technology,humanities,entre áreas,3,0.0031746031746031746
+finetuning_texto,humanities,medical and health sciences,entre áreas,3,0.01818181818181818
+finetuning_texto,medical and health sciences,humanities,entre áreas,3,0.004087193460490463
+clasico_tfidf,engineering and technology,humanities,entre áreas,2,0.0021164021164021165
+clasico_word2vec,engineering and technology,humanities,entre áreas,2,0.0021164021164021165
+clasico_transformer,humanities,medical and health sciences,entre áreas,2,0.012121212121212121
+red_tfidf,agricultural sciences,humanities,entre áreas,2,0.021505376344086023
+red_tfidf,humanities,medical and health sciences,entre áreas,2,0.012121212121212121
+red_word2vec,humanities,engineering and technology,entre áreas,2,0.012121212121212121
+red_word2vec,humanities,medical and health sciences,entre áreas,2,0.012121212121212121
+red_word2vec,medical and health sciences,agricultural sciences,entre áreas,2,0.0027247956403269754
+red_transformer,medical and health sciences,agricultural sciences,entre áreas,2,0.0027247956403269754
+finetuning_texto,agricultural sciences,medical and health sciences,entre áreas,2,0.021505376344086023
+finetuning_texto,agricultural sciences,social sciences,entre áreas,2,0.021505376344086023
+finetuning_texto,medical and health sciences,agricultural sciences,entre áreas,2,0.0027247956403269754
+clasico_tfidf,humanities,medical and health sciences,entre áreas,1,0.006060606060606061
+clasico_tfidf,medical and health sciences,agricultural sciences,entre áreas,1,0.0013623978201634877
+clasico_tfidf,medical and health sciences,humanities,entre áreas,1,0.0013623978201634877
+clasico_word2vec,humanities,agricultural sciences,entre áreas,1,0.006060606060606061
+clasico_word2vec,humanities,medical and health sciences,entre áreas,1,0.006060606060606061
+clasico_word2vec,medical and health sciences,humanities,entre áreas,1,0.0013623978201634877
+clasico_transformer,agricultural sciences,humanities,entre áreas,1,0.010752688172043012
+clasico_transformer,medical and health sciences,agricultural sciences,entre áreas,1,0.0013623978201634877
+red_tfidf,medical and health sciences,humanities,entre áreas,1,0.0013623978201634877
+red_word2vec,agricultural sciences,humanities,entre áreas,1,0.010752688172043012
+red_word2vec,medical and health sciences,humanities,entre áreas,1,0.0013623978201634877
+red_transformer,agricultural sciences,humanities,entre áreas,1,0.010752688172043012
+red_transformer,humanities,agricultural sciences,entre áreas,1,0.006060606060606061
+red_transformer,humanities,medical and health sciences,entre áreas,1,0.006060606060606061
+finetuning_texto,engineering and technology,humanities,entre áreas,1,0.0010582010582010583

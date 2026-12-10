@@ -1,0 +1,20 @@
+﻿variable,tipo,dtype_pandas,ausentes,ausentes_pct
+projectID,Identificador entero,int64,0,0.0
+acronym,Texto,object,0,0.0
+title,Texto,object,0,0.0
+summary,Texto,object,0,0.0
+startDate,Fecha,datetime64[ns],11,0.03
+endDate,Fecha,datetime64[ns],11,0.03
+totalCost,Número decimal,float64,0,0.0
+ecMaxContribution,Número decimal,float64,0,0.0
+masterCall,Texto,object,20358,57.54
+subCall,Texto,object,0,0.0
+fundingScheme,Texto,object,0,0.0
+rcn,Identificador entero,int64,0,0.0
+topic,Texto,object,0,0.0
+topic_title,Texto,object,0,0.0
+countryContr,Texto (país e importe),object,0,0.0
+coordinatorCountry,Código de país,object,0,0.0
+euroSciVocCode,Lista de códigos en texto,object,3326,9.4
+publicationID,Lista de ID en texto,object,18166,51.35
+patentID,Lista de ID en texto,object,34499,97.52

@@ -1,0 +1,5 @@
+﻿conjunto,unidad,n,media,desv_tipica,min,p25,mediana,p75,max
+Todos,palabras,35378,264.56,43.29,1,256.0,276.0,289.0,587
+Todos,caracteres,35378,1831.76,288.41,2,1805.0,1959.0,1991.0,3988
+Con etiqueta,palabras,31982,265.34,41.85,1,257.0,276.0,289.0,587
+Con etiqueta,caracteres,31982,1838.09,278.2,5,1813.0,1960.0,1991.0,3988

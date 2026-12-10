@@ -1,0 +1,4 @@
+particion,tokens,tokens_oov,porcentaje_oov,documentos_sin_vector
+train,3701272,66127,1.7866020114166157,0
+val,740511,24994,3.3752368297027324,0
+test,738254,24739,3.351014691420568,0

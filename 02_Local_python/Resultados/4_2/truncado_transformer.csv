@@ -1,0 +1,4 @@
+particion,documentos,documentos_truncados,porcentaje_truncado
+train,22844,21288,93.1885834354754
+val,4569,4255,93.1275990369884
+test,4569,4233,92.64609323703218

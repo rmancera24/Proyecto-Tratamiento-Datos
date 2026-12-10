@@ -1,0 +1,34 @@
+========================================================================
+APARTADO 5 - EXTENSION: APORTACION DEL RESUMEN VS. METADATOS (NIVEL 2)
+========================================================================
+
+[CONFIGURACION DEL EXPERIMENTO]
+- Registros originales       : 35378
+- Registros validos (Nivel 2): 31982 (39 disciplinas EuroSciVoc)
+- Particiones (agrupadas)    : Train=22844 | Val=4569 | Test=4569
+- Clasificador               : LogisticRegression (OvR, solver=liblinear, seed=42)
+- Grid de hiperparametros    : C in [0.1, 1.0, 10.0] (criterio: F1 macro val)
+- Variables metadatos        : totalCost, ecMaxContribution, duracion_dias,
+                               num_paises, pais_coordinador (one-hot)
+- Preprocesamiento metadatos : log1p + imputacion mediana (11 nulos en duracion)
+                               + StandardScaler + reescalado por norma L2
+
+[RESULTADOS EN TEST (n = 4569)]
+Modelo                     |  C   | Exactitud | F1 macro
+---------------------------|------|-----------|---------
+Clase mayoritaria          |  -   |   10.83%  |  0.0050
+Solo metadatos             | 10.0 |   14.51%  |  0.0231
+Solo resumen (TF-IDF)      | 10.0 |   53.56%  |  0.3588
+Resumen + metadatos        | 10.0 |   53.47%  |  0.3535
+
+[COMPARATIVA BOOTSTRAP PAREADO (5000 REPLICAS, IC 95%)]
+- Texto vs. Metadatos (F1 macro)       : +33.57 pts  IC95% [+31.62, +35.26]
+- Combinado vs. Texto (F1 macro)       :  -0.53 pts  IC95% [ -1.47,  +0.43]
+- Combinado vs. Texto (Exactitud)      :  -0.09 pts  IC95% [ -0.57,  +0.39]
+
+[ANALISIS DE ERRORES]
+- Recuperacion de metadatos sobre baseline : 5.1% de la mejora de TF-IDF
+- Clases con 0 aciertos (solo metadatos)   : 31 / 39
+- Mejor clase (solo metadatos)             : biological sciences (F1=0.245, n=495)
+- Balance combinado vs. solo texto         : +62 corregidos / -66 perdidos (neto: -4)
+========================================================================

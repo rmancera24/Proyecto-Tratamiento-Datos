@@ -1,0 +1,157 @@
+﻿modelo,clase,soporte,precision,recall,f1
+baseline,agricultural biotechnology,5,0.0,0.0,0.0
+baseline,"agriculture, forestry, and fisheries",65,0.0,0.0,0.0
+baseline,animal and dairy science,19,0.0,0.0,0.0
+baseline,arts,28,0.0,0.0,0.0
+baseline,basic medicine,273,0.0,0.0,0.0
+baseline,biological sciences,495,0.10833880499015101,1.0,0.19549763033175355
+baseline,chemical engineering,18,0.0,0.0,0.0
+baseline,chemical sciences,226,0.0,0.0,0.0
+baseline,civil engineering,45,0.0,0.0,0.0
+baseline,clinical medicine,270,0.0,0.0,0.0
+baseline,computer and information sciences,416,0.0,0.0,0.0
+baseline,earth and related environmental sciences,146,0.0,0.0,0.0
+baseline,economics and business,271,0.0,0.0,0.0
+baseline,educational sciences,19,0.0,0.0,0.0
+baseline,"electrical engineering, electronic engineering, information engineering",272,0.0,0.0,0.0
+baseline,environmental biotechnology,4,0.0,0.0,0.0
+baseline,environmental engineering,289,0.0,0.0,0.0
+baseline,health sciences,88,0.0,0.0,0.0
+baseline,history and archaeology,49,0.0,0.0,0.0
+baseline,industrial biotechnology,13,0.0,0.0,0.0
+baseline,languages and literature,45,0.0,0.0,0.0
+baseline,law,21,0.0,0.0,0.0
+baseline,materials engineering,137,0.0,0.0,0.0
+baseline,mathematics,133,0.0,0.0,0.0
+baseline,mechanical engineering,81,0.0,0.0,0.0
+baseline,media and communications,5,0.0,0.0,0.0
+baseline,medical biotechnology,101,0.0,0.0,0.0
+baseline,medical engineering,19,0.0,0.0,0.0
+baseline,nanotechnology,36,0.0,0.0,0.0
+baseline,other engineering and technologies,31,0.0,0.0,0.0
+baseline,other humanities,9,0.0,0.0,0.0
+baseline,other medical sciences,2,0.0,0.0,0.0
+baseline,"philosophy, ethics and religion",34,0.0,0.0,0.0
+baseline,physical sciences,373,0.0,0.0,0.0
+baseline,political sciences,121,0.0,0.0,0.0
+baseline,psychology,41,0.0,0.0,0.0
+baseline,social geography,164,0.0,0.0,0.0
+baseline,sociology,201,0.0,0.0,0.0
+baseline,veterinary sciences,4,0.0,0.0,0.0
+metadatos,agricultural biotechnology,5,0.0,0.0,0.0
+metadatos,"agriculture, forestry, and fisheries",65,0.0,0.0,0.0
+metadatos,animal and dairy science,19,0.0,0.0,0.0
+metadatos,arts,28,0.0,0.0,0.0
+metadatos,basic medicine,273,0.11904761904761904,0.018315018315018316,0.031746031746031744
+metadatos,biological sciences,495,0.15098777046095954,0.6484848484848484,0.24494467760396796
+metadatos,chemical engineering,18,0.0,0.0,0.0
+metadatos,chemical sciences,226,0.0,0.0,0.0
+metadatos,civil engineering,45,0.0,0.0,0.0
+metadatos,clinical medicine,270,0.12,0.022222222222222223,0.0375
+metadatos,computer and information sciences,416,0.14584740040513167,0.5192307692307693,0.22772799156562995
+metadatos,earth and related environmental sciences,146,0.0,0.0,0.0
+metadatos,economics and business,271,0.1165644171779141,0.07011070110701106,0.08755760368663594
+metadatos,educational sciences,19,0.0,0.0,0.0
+metadatos,"electrical engineering, electronic engineering, information engineering",272,0.08333333333333333,0.003676470588235294,0.007042253521126761
+metadatos,environmental biotechnology,4,0.0,0.0,0.0
+metadatos,environmental engineering,289,0.12953367875647667,0.08650519031141868,0.1037344398340249
+metadatos,health sciences,88,0.0,0.0,0.0
+metadatos,history and archaeology,49,0.0,0.0,0.0
+metadatos,industrial biotechnology,13,0.0,0.0,0.0
+metadatos,languages and literature,45,0.0,0.0,0.0
+metadatos,law,21,0.0,0.0,0.0
+metadatos,materials engineering,137,0.0,0.0,0.0
+metadatos,mathematics,133,0.0,0.0,0.0
+metadatos,mechanical engineering,81,0.0,0.0,0.0
+metadatos,media and communications,5,0.0,0.0,0.0
+metadatos,medical biotechnology,101,0.0,0.0,0.0
+metadatos,medical engineering,19,0.0,0.0,0.0
+metadatos,nanotechnology,36,0.0,0.0,0.0
+metadatos,other engineering and technologies,31,0.0,0.0,0.0
+metadatos,other humanities,9,0.0,0.0,0.0
+metadatos,other medical sciences,2,0.0,0.0,0.0
+metadatos,"philosophy, ethics and religion",34,0.0,0.0,0.0
+metadatos,physical sciences,373,0.14084507042253522,0.1876675603217158,0.16091954022988506
+metadatos,political sciences,121,0.0,0.0,0.0
+metadatos,psychology,41,0.0,0.0,0.0
+metadatos,social geography,164,0.0,0.0,0.0
+metadatos,sociology,201,0.0,0.0,0.0
+metadatos,veterinary sciences,4,0.0,0.0,0.0
+texto,agricultural biotechnology,5,0.0,0.0,0.0
+texto,"agriculture, forestry, and fisheries",65,0.375,0.27692307692307694,0.3185840707964602
+texto,animal and dairy science,19,0.5,0.3157894736842105,0.3870967741935484
+texto,arts,28,0.4,0.14285714285714285,0.21052631578947367
+texto,basic medicine,273,0.5381944444444444,0.5677655677655677,0.5525846702317291
+texto,biological sciences,495,0.5569176882661997,0.6424242424242425,0.5966228893058161
+texto,chemical engineering,18,1.0,0.05555555555555555,0.10526315789473684
+texto,chemical sciences,226,0.4549763033175355,0.4247787610619469,0.43935926773455375
+texto,civil engineering,45,0.6666666666666666,0.17777777777777778,0.2807017543859649
+texto,clinical medicine,270,0.5605536332179931,0.6,0.5796064400715564
+texto,computer and information sciences,416,0.4850615114235501,0.6634615384615384,0.5604060913705584
+texto,earth and related environmental sciences,146,0.5673758865248227,0.547945205479452,0.5574912891986062
+texto,economics and business,271,0.5763888888888888,0.6125461254612546,0.59391771019678
+texto,educational sciences,19,0.5555555555555556,0.2631578947368421,0.35714285714285715
+texto,"electrical engineering, electronic engineering, information engineering",272,0.5163934426229508,0.4632352941176471,0.4883720930232558
+texto,environmental biotechnology,4,0.0,0.0,0.0
+texto,environmental engineering,289,0.5063938618925832,0.6851211072664359,0.5823529411764706
+texto,health sciences,88,0.6,0.3068181818181818,0.40601503759398494
+texto,history and archaeology,49,0.37735849056603776,0.40816326530612246,0.39215686274509803
+texto,industrial biotechnology,13,0.0,0.0,0.0
+texto,languages and literature,45,0.5813953488372093,0.5555555555555556,0.5681818181818182
+texto,law,21,0.4444444444444444,0.19047619047619047,0.26666666666666666
+texto,materials engineering,137,0.48695652173913045,0.40875912408759124,0.4444444444444444
+texto,mathematics,133,0.7980769230769231,0.6240601503759399,0.70042194092827
+texto,mechanical engineering,81,0.3783783783783784,0.345679012345679,0.36129032258064514
+texto,media and communications,5,0.0,0.0,0.0
+texto,medical biotechnology,101,0.6901408450704225,0.48514851485148514,0.5697674418604651
+texto,medical engineering,19,0.5,0.05263157894736842,0.09523809523809523
+texto,nanotechnology,36,0.4444444444444444,0.2222222222222222,0.2962962962962963
+texto,other engineering and technologies,31,0.46153846153846156,0.1935483870967742,0.2727272727272727
+texto,other humanities,9,0.0,0.0,0.0
+texto,other medical sciences,2,0.0,0.0,0.0
+texto,"philosophy, ethics and religion",34,0.64,0.47058823529411764,0.5423728813559322
+texto,physical sciences,373,0.5671296296296297,0.6568364611260054,0.6086956521739131
+texto,political sciences,121,0.46017699115044247,0.4297520661157025,0.4444444444444444
+texto,psychology,41,0.7,0.17073170731707318,0.27450980392156865
+texto,social geography,164,0.7077922077922078,0.6646341463414634,0.6855345911949685
+texto,sociology,201,0.45320197044334976,0.4577114427860697,0.45544554455445546
+texto,veterinary sciences,4,0.0,0.0,0.0
+combinado,agricultural biotechnology,5,0.0,0.0,0.0
+combinado,"agriculture, forestry, and fisheries",65,0.37254901960784315,0.2923076923076923,0.3275862068965517
+combinado,animal and dairy science,19,0.4444444444444444,0.21052631578947367,0.2857142857142857
+combinado,arts,28,0.3,0.10714285714285714,0.15789473684210525
+combinado,basic medicine,273,0.5360824742268041,0.5714285714285714,0.5531914893617021
+combinado,biological sciences,495,0.5611888111888111,0.6484848484848484,0.6016869728209935
+combinado,chemical engineering,18,1.0,0.05555555555555555,0.10526315789473684
+combinado,chemical sciences,226,0.45454545454545453,0.42035398230088494,0.4367816091954023
+combinado,civil engineering,45,0.6363636363636364,0.15555555555555556,0.25
+combinado,clinical medicine,270,0.5778546712802768,0.6185185185185185,0.5974955277280859
+combinado,computer and information sciences,416,0.48841354723707664,0.6586538461538461,0.5609007164790174
+combinado,earth and related environmental sciences,146,0.5633802816901409,0.547945205479452,0.5555555555555556
+combinado,economics and business,271,0.5689655172413793,0.6088560885608856,0.5882352941176471
+combinado,educational sciences,19,0.5,0.2631578947368421,0.3448275862068966
+combinado,"electrical engineering, electronic engineering, information engineering",272,0.5232067510548524,0.45588235294117646,0.48722986247544203
+combinado,environmental biotechnology,4,0.0,0.0,0.0
+combinado,environmental engineering,289,0.5153061224489796,0.698961937716263,0.593245227606461
+combinado,health sciences,88,0.5434782608695652,0.2840909090909091,0.373134328358209
+combinado,history and archaeology,49,0.4,0.40816326530612246,0.40404040404040403
+combinado,industrial biotechnology,13,0.0,0.0,0.0
+combinado,languages and literature,45,0.6097560975609756,0.5555555555555556,0.5813953488372093
+combinado,law,21,0.3,0.14285714285714285,0.1935483870967742
+combinado,materials engineering,137,0.47107438016528924,0.41605839416058393,0.4418604651162791
+combinado,mathematics,133,0.780952380952381,0.6165413533834586,0.6890756302521008
+combinado,mechanical engineering,81,0.3698630136986301,0.3333333333333333,0.35064935064935066
+combinado,media and communications,5,0.0,0.0,0.0
+combinado,medical biotechnology,101,0.7,0.48514851485148514,0.5730994152046783
+combinado,medical engineering,19,0.6666666666666666,0.10526315789473684,0.18181818181818182
+combinado,nanotechnology,36,0.4666666666666667,0.19444444444444445,0.27450980392156865
+combinado,other engineering and technologies,31,0.4117647058823529,0.22580645161290322,0.2916666666666667
+combinado,other humanities,9,0.0,0.0,0.0
+combinado,other medical sciences,2,0.0,0.0,0.0
+combinado,"philosophy, ethics and religion",34,0.64,0.47058823529411764,0.5423728813559322
+combinado,physical sciences,373,0.5617715617715617,0.646112600536193,0.600997506234414
+combinado,political sciences,121,0.4628099173553719,0.4628099173553719,0.4628099173553719
+combinado,psychology,41,0.5833333333333334,0.17073170731707318,0.2641509433962264
+combinado,social geography,164,0.7019867549668874,0.6463414634146342,0.6730158730158731
+combinado,sociology,201,0.4411764705882353,0.44776119402985076,0.4444444444444444
+combinado,veterinary sciences,4,0.0,0.0,0.0
