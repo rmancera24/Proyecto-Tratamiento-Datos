@@ -1,0 +1,11 @@
+Representación,Modelo,Mejor Config (Val),Val Macro-F1,Test Accuracy,Test Macro-F1,Test Weighted-F1,Tiempo (s)
+TF-IDF,LogisticRegression,"C=3.0, cw=balanced",0.3988,0.5115,0.3824,0.5122,22.9
+TF-IDF,LinearSVC,"C=0.2, cw=balanced",0.384,0.5294,0.3768,0.525,23.8
+TF-IDF,PyTorch MLP,"h=256, drop=0.5, lr=0.001, cw=balanced",0.3645,0.4912,0.3435,0.4887,83.3
+Texto Crudo (End-to-End),BERT Fine-Tuned,"lr=2e-5, bs=32, ep=3, len=512 (fija)",0.3133,0.5717,0.3241,0.5512,1731.2
+Word2Vec,LinearSVC,"C=0.05, cw=None",0.2872,0.4514,0.3015,0.445,6.8
+Word2Vec,LogisticRegression,"C=0.05, cw=balanced",0.2974,0.3941,0.2997,0.4146,6.2
+Word2Vec,PyTorch MLP,"h=256, drop=0.4, lr=0.001, cw=balanced",0.3032,0.3839,0.2984,0.4039,21.3
+BERT-Frozen,LogisticRegression,"C=0.05, cw=balanced",0.292,0.3993,0.2959,0.4144,6.5
+BERT-Frozen,PyTorch MLP,"h=384, drop=0.4, lr=0.0005, cw=balanced",0.3125,0.3922,0.295,0.4041,21.9
+BERT-Frozen,LinearSVC,"C=3.0, cw=None",0.2768,0.4268,0.2783,0.42,6.7
